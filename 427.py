@@ -1,0 +1,5 @@
+numbers = list(map(int, input().split()))
+print(min(numbers))
+print(max(numbers))
+print(len(numbers))
+print(sum(numbers) / len(numbers))
